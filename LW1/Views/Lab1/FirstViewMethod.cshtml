@@ -1,0 +1,12 @@
+﻿@model List<string>
+@{
+    ViewData["Title"] = "Список овощей";
+}
+
+<h2 class="display-6 mb-4">Список овощей</h2>
+<ul class="list-unstyled">
+    @foreach (var vegetable in Model)
+    {
+        <li class="mb-1">@vegetable</li>
+    }
+</ul>
